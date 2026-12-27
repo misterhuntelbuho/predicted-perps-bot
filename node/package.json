@@ -1,0 +1,1 @@
+{"description":"Hunt Steady Perps: steady low-leverage crypto perps momentum bot for make.fun predicted-perps-week-01 (paper only).","engines":{"node":">=22"},"name":"predicted-perps-bot","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs"},"type":"module","version":"1.0.0"}
